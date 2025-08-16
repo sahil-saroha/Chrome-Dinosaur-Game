@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Chrome Dinosaur Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stage" id="stage" tabindex="0">
+  <div class="sky"></div>
+
+  <!-- Dinosaur (use separate image file) -->
+  <div class="dino-wrap dino-run" id="dinoWrap" aria-hidden="true">
+    <img src="images/dino.svg" alt="dino" style="width:100%;height:100%;" />
+  </div>
+
+  <!-- Ground -->
+  <div class="ground"></div>
+
+  <!-- HUD -->
+  <div class="hud" id="hud">Score: 0</div>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="panel">
+      <div id="gameOverText"><strong>Game Over</strong></div>
+      <div style="margin-top:6px;font-size:13px;color:#333" id="finalScore">Score: 0</div>
+      <button class="btn" id="restartBtn">Restart</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

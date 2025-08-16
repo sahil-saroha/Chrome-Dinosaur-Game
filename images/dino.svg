@@ -1,0 +1,26 @@
+<!-- save this as dino.svg or copy into your HTML -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" width="400" height="240">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#4CAF50"></stop>
+      <stop offset="1" stop-color="#2E7D32"></stop>
+    </linearGradient>
+  </defs>
+  <!-- body -->
+  <g id="dino" transform="translate(10,10)">
+    <ellipse cx="60" cy="60" rx="48" ry="34" fill="url(#g1)"></ellipse>
+    <!-- neck/head -->
+    <rect x="96" y="32" width="24" height="14" rx="6" ry="6" transform="rotate(-20 108 39)" fill="url(#g1)"></rect>
+    <circle cx="120" cy="28" r="12" fill="url(#g1)"></circle>
+    <circle cx="124" cy="26" r="2.2" fill="#fff"></circle>
+    <!-- legs -->
+    <rect x="30" y="86" width="12" height="22" rx="4" ry="4" fill="#1B5E20"></rect>
+    <rect x="62" y="86" width="12" height="22" rx="4" ry="4" fill="#1B5E20"></rect>
+    <!-- tail -->
+    <path d="M18 66 q-24 -8 -8 -20 q12 -6 26 -2" fill="url(#g1)"></path>
+    <!-- spines -->
+    <path d="M36 40 l-6 -12 l8 6 l6 -10 l1 16 l12 -6 l-10 16" fill="#2E7D32" opacity="0.95"></path>
+    <!-- smile -->
+    <path d="M112 34 q-6 6 -14 2" stroke="#113311" stroke-width="2" fill="none" stroke-linecap="round"></path>
+  </g>
+</svg>
